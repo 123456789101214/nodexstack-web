@@ -5,6 +5,8 @@ import Process from "@/components/sections/process/Process";
 import SelectedWorks from "@/components/sections/works/SelectedWorks"
 import Technologies from "@/components/sections/technologies/Technologies";
 import ManifestoCarousel from "@/components/sections/ManifestoCarousel/ManifestoCarousel";
+import PricingSection from "@/components/sections/PricingSection/PricingSection";
+import Company from "@/components/sections/Company/Company";
 import CTA from "@/components/sections/cta/CTA";
 import Footer from "@/components/layout/Footer";
 
@@ -17,6 +19,8 @@ export default function Home() {
       <SelectedWorks />
       <Technologies />
       <ManifestoCarousel />
+      <PricingSection />
+      <Company />
       <CTA />
       <Footer />
       {/* Scroll scroll wenna podi space ekak (Testing purpose) */}

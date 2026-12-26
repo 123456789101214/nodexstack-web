@@ -3,16 +3,18 @@ import { Inter, Space_Grotesk } from "next/font/google";
 import SmoothScroll from "@/components/common/SmoothScroll";
 import CustomCursor from "@/components/common/CustomCursor";
 import Navbar from "@/components/layout/Navbar";
+import SiteShell from "@/components/layout/SiteShell";
+import FloatingWhatsApp from "@/components/ui/FloatingWhatsApp";
 import "./globals.css";
 
 // Typography Setup
-const inter = Inter({ 
+const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
   display: "swap",
 });
 
-const spaceGrotesk = Space_Grotesk({ 
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
   variable: "--font-space-grotesk",
   display: "swap",
@@ -54,10 +56,7 @@ export default function RootLayout({ children }) {
       <body className="min-h-screen bg-background text-foreground font-sans antialiased selection:bg-accent-cyan selection:text-background overflow-x-hidden cursor-none">
         <CustomCursor />
         <SmoothScroll>
-          <Navbar />
-          <main className="relative flex flex-col min-h-screen">
-            {children}
-          </main>
+          <SiteShell>{children}</SiteShell>
         </SmoothScroll>
       </body>
     </html>
